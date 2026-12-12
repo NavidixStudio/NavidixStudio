@@ -162,7 +162,7 @@
     <animate attributeName="x" values="32;440;32" dur="6.8s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="36" y="184" class="mono" font-size="10.2" fill="#8EA7CE">FE: <tspan fill="#FFFFFF" font-weight="700">1,326</tspan>  &#183;  GW: <tspan fill="#FFFFFF" font-weight="700">553</tspan>  &#183;  <tspan fill="#FFFFFF" font-weight="700">1,879+</tspan> commits</text>
+  <text x="36" y="184" class="mono" font-size="10.2" fill="#8EA7CE">FE: <tspan fill="#FFFFFF" font-weight="700">1,534</tspan>  &#183;  GW: <tspan fill="#FFFFFF" font-weight="700">631</tspan>  &#183;  <tspan fill="#FFFFFF" font-weight="700">2,165+</tspan> commits</text>
   <g transform="translate(362, 174)">
     <text x="-8" y="10" text-anchor="end" class="mono" font-size="9.5" fill="#6F88B0">LOAD</text>
     <rect x="0" y="1" width="9" height="9" rx="2" fill="#131E34"/>
@@ -171,50 +171,50 @@
     <rect x="39" y="1" width="9" height="9" rx="2" fill="#E3202A"/>
     <rect x="52" y="1" width="9" height="9" rx="2" fill="#FF5E57"/>
   </g>
-  <text x="36" y="203" class="mono" font-size="10" fill="#647FA8">66 Backend Services &#183; Multi-Track NLE &#183; 60fps Motion &#183; Telegram Bot</text>
+  <text x="36" y="203" class="mono" font-size="10" fill="#647FA8">72 Backend Services &#183; Remote MCP &#183; Cut NLE &#183; 60fps Motion</text>
 
   <rect x="500" y="18" width="442" height="200" rx="13" fill="#0B1222" stroke="#243656" stroke-width="1.2"/>
   <text x="518" y="42" class="mono" font-size="11" font-weight="700" fill="#B9D5FF" letter-spacing="0.9">NAVIDIX 2026 FLAGSHIP AI INDEX</text>
-  <text x="924" y="42" text-anchor="end" class="mono" font-size="10.2" fill="#7DD3FC">VERIFIED &#183; NOV 2026</text>
+  <text x="924" y="42" text-anchor="end" class="mono" font-size="10.2" fill="#7DD3FC">VERIFIED &#183; DEC 2026</text>
   <line x1="500" y1="53" x2="942" y2="53" stroke="#1E2E4A" stroke-width="1"/>
 
   <g transform="translate(518, 62)">
-    <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">Claude Fable 5.2 &amp; GPT-6.2 Astra <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; Frontier Reasoning · 1M Context</tspan></text>
-    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#8FDBFF">99.4%</text>
+    <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">Claude Fable 5.2 &amp; GPT-6.3 Astra <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; Frontier Reasoning · 1M Context</tspan></text>
+    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#8FDBFF">99.5%</text>
     <rect x="0" y="16" width="402" height="6.5" rx="3.2" fill="#121C31"/>
-    <rect x="0" y="16" width="399.6" height="6.5" rx="3.2" fill="url(#bmGrad0)">
+    <rect x="0" y="16" width="400.0" height="6.5" rx="3.2" fill="url(#bmGrad0)">
       <animate attributeName="opacity" values="0.82;1;0.82" dur="2.2s" repeatCount="indefinite"/>
     </rect>
   </g>
   <g transform="translate(518, 93)">
     <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">Gemini 4 Neon &amp; 4 Carbon <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; #1 Coding Agent · Multimodal</tspan></text>
-    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#C4B5FD">99.0%</text>
+    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#C4B5FD">99.1%</text>
     <rect x="0" y="16" width="402" height="6.5" rx="3.2" fill="#121C31"/>
-    <rect x="0" y="16" width="398" height="6.5" rx="3.2" fill="url(#bmGrad1)">
+    <rect x="0" y="16" width="398.4" height="6.5" rx="3.2" fill="url(#bmGrad1)">
       <animate attributeName="opacity" values="0.82;1;0.82" dur="2.55s" repeatCount="indefinite"/>
     </rect>
   </g>
   <g transform="translate(518, 124)">
-    <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">Gemini Omni 1.2 &amp; Seedance 2.0 <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; 4K Cinema Video + Native Audio</tspan></text>
-    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#FF6A5A">98.6%</text>
+    <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">FLUX 3.1 Video &amp; Seedance 2.5 <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; 4K Multi-Ref Cinema + Audio</tspan></text>
+    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#FF6A5A">98.8%</text>
     <rect x="0" y="16" width="402" height="6.5" rx="3.2" fill="#121C31"/>
-    <rect x="0" y="16" width="396.4" height="6.5" rx="3.2" fill="url(#bmGrad2)">
+    <rect x="0" y="16" width="397.2" height="6.5" rx="3.2" fill="url(#bmGrad2)">
       <animate attributeName="opacity" values="0.82;1;0.82" dur="2.9s" repeatCount="indefinite"/>
     </rect>
   </g>
   <g transform="translate(518, 155)">
-    <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">Flux 3 &amp; Nano Banana 2.1 <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; 4K Realism · Face-Lock · FA Type</tspan></text>
-    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#FDE047">98.2%</text>
+    <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">FLUX 3.1 Image &amp; Nano Banana 3 <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; 4K Realism · Transparent · FA Type</tspan></text>
+    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#FDE047">98.4%</text>
     <rect x="0" y="16" width="402" height="6.5" rx="3.2" fill="#121C31"/>
-    <rect x="0" y="16" width="394.8" height="6.5" rx="3.2" fill="url(#bmGrad3)">
+    <rect x="0" y="16" width="395.6" height="6.5" rx="3.2" fill="url(#bmGrad3)">
       <animate attributeName="opacity" values="0.82;1;0.82" dur="3.25s" repeatCount="indefinite"/>
     </rect>
   </g>
   <g transform="translate(518, 186)">
-    <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">Google Veo 3.1 &amp; Recraft V4.1 <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; Lip-Sync Cinema &amp; Pure SVG</tspan></text>
-    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#6EE7B7">97.8%</text>
+    <text x="0" y="11" class="sans" font-size="11.8" font-weight="700" fill="#E6F0FF">HappyWan Prime &amp; Recraft V4.1 <tspan class="mono" font-size="9.8" font-weight="400" fill="#829BC4">&#183; 45s Cinema Shots &amp; Pure SVG</tspan></text>
+    <text x="402" y="11" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#6EE7B7">98.0%</text>
     <rect x="0" y="16" width="402" height="6.5" rx="3.2" fill="#121C31"/>
-    <rect x="0" y="16" width="393.2" height="6.5" rx="3.2" fill="url(#bmGrad4)">
+    <rect x="0" y="16" width="394.0" height="6.5" rx="3.2" fill="url(#bmGrad4)">
       <animate attributeName="opacity" values="0.82;1;0.82" dur="3.6s" repeatCount="indefinite"/>
     </rect>
   </g>

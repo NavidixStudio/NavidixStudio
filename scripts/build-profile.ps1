@@ -211,7 +211,7 @@ $heroSvg = @"
   <g transform="translate(182, 288)">
     <rect x="0" y="0" width="126" height="66" rx="11" fill="#0D1628" fill-opacity="0.88" stroke="#2B3E63" stroke-width="1"/>
     <line x1="12" y1="1" x2="64" y2="1" stroke="#38BDF8" stroke-width="2"/>
-    <text x="14" y="31" class="sans" font-size="22" font-weight="800" fill="#8FDBFF">1,880+</text>
+    <text x="14" y="31" class="sans" font-size="22" font-weight="800" fill="#8FDBFF">2,165+</text>
     <text x="14" y="50" class="mono" font-size="9.8" font-weight="600" fill="#8FA8D0" letter-spacing="0.8">SOLO COMMITS</text>
   </g>
   <g transform="translate(320, 288)">
@@ -223,7 +223,7 @@ $heroSvg = @"
   <g transform="translate(458, 288)">
     <rect x="0" y="0" width="126" height="66" rx="11" fill="#0D1628" fill-opacity="0.88" stroke="#2B3E63" stroke-width="1"/>
     <line x1="12" y1="1" x2="64" y2="1" stroke="#34D399" stroke-width="2"/>
-    <text x="14" y="31" class="sans" font-size="22" font-weight="800" fill="#6EE7B7">66</text>
+    <text x="14" y="31" class="sans" font-size="22" font-weight="800" fill="#6EE7B7">72</text>
     <text x="14" y="50" class="mono" font-size="9.8" font-weight="600" fill="#8FA8D0" letter-spacing="0.8">BACKEND SVCS</text>
   </g>
 
@@ -375,7 +375,7 @@ $termSvg = @"
   <circle cx="68" cy="35" r="5" fill="#27C93F"/>
   <rect x="88" y="23" width="166" height="29" rx="6" fill="#0B1220" stroke="#263859" stroke-width="1"/>
   <text x="102" y="41" class="mono" font-size="11.5" font-weight="600" fill="#E2E8F0">pipeline.navidix.ts</text>
-  <text x="518" y="40" text-anchor="end" class="mono" font-size="10.5" fill="#38BDF8">&#9679; SDK v2026.11</text>
+  <text x="518" y="40" text-anchor="end" class="mono" font-size="10.5" fill="#38BDF8">&#9679; SDK v2026.12</text>
 
   <!-- Animated Scanning Execution Bar + Left Active Indicator -->
   <g>
@@ -402,29 +402,29 @@ $termSvg = @"
   </g>
   <line x1="54" y1="53" x2="54" y2="324" stroke="#1B2942" stroke-width="1"/>
 
-  <!-- Always-Crisp Syntax-Highlighted TypeScript Pipeline (Nov 2026 Flagship Models) -->
+  <!-- Always-Crisp Syntax-Highlighted TypeScript Pipeline (Dec 2026 Flagship Models) -->
   <g class="mono" font-size="11.5">
     <text x="64" y="76"><tspan class="kw">import</tspan> <tspan class="txt">{ NavidixOS }</tspan> <tspan class="kw">from</tspan> <tspan class="str">"@navidix/ai-gateway"</tspan><tspan class="txt">;</tspan></text>
-    <text x="64" y="95"><tspan class="kw">const</tspan> <tspan class="txt">nvx = </tspan><tspan class="kw">new</tspan> <tspan class="fn">NavidixOS</tspan><tspan class="txt">({ </tspan><tspan class="prp">models</tspan><tspan class="txt">: </tspan><tspan class="num">470</tspan><tspan class="txt">, </tspan><tspan class="prp">rooms</tspan><tspan class="txt">: </tspan><tspan class="num">9</tspan><tspan class="txt"> });</tspan></text>
+    <text x="64" y="95"><tspan class="kw">const</tspan> <tspan class="txt">nvx = </tspan><tspan class="kw">new</tspan> <tspan class="fn">NavidixOS</tspan><tspan class="txt">({ </tspan><tspan class="prp">models</tspan><tspan class="txt">: </tspan><tspan class="num">470</tspan><tspan class="txt">, </tspan><tspan class="prp">mcp</tspan><tspan class="txt">: </tspan><tspan class="kw">true</tspan><tspan class="txt"> });</tspan></text>
 
     <g class="stage-a">
       <text x="64" y="114" class="cmt">// 1. Frontier Reasoning, Coding Agents &amp; Deep Audit</text>
       <text x="64" y="133"><tspan class="kw">const</tspan> <tspan class="txt">plan = </tspan><tspan class="kw">await</tspan> <tspan class="txt">nvx.</tspan><tspan class="fn">reason</tspan><tspan class="txt">({</tspan></text>
-      <text x="80" y="152"><tspan class="prp">lead</tspan><tspan class="txt">: [</tspan><tspan class="str">"claude-fable-5.2"</tspan><tspan class="txt">, </tspan><tspan class="str">"gpt-6.2-astra"</tspan><tspan class="txt">],</tspan></text>
+      <text x="80" y="152"><tspan class="prp">lead</tspan><tspan class="txt">: [</tspan><tspan class="str">"claude-fable-5.2"</tspan><tspan class="txt">, </tspan><tspan class="str">"gpt-6.3-astra"</tspan><tspan class="txt">],</tspan></text>
       <text x="80" y="171"><tspan class="prp">code</tspan><tspan class="txt">: </tspan><tspan class="str">"gemini-4-neon"</tspan><tspan class="txt">, </tspan><tspan class="prp">fast</tspan><tspan class="txt">: </tspan><tspan class="str">"deepseek-v4.1"</tspan></text>
       <text x="64" y="190"><tspan class="txt">});</tspan></text>
     </g>
 
     <g class="stage-b">
       <text x="64" y="209" class="cmt">// 2. 4K Studio Photo, Face-Lock &amp; Pure Vector SVG</text>
-      <text x="64" y="228"><tspan class="kw">const</tspan> <tspan class="txt">art = </tspan><tspan class="kw">await</tspan> <tspan class="txt">nvx.</tspan><tspan class="fn">imagine</tspan><tspan class="txt">({ </tspan><tspan class="prp">raw</tspan><tspan class="txt">: </tspan><tspan class="str">"flux-3-image"</tspan><tspan class="txt">,</tspan></text>
-      <text x="80" y="247"><tspan class="prp">edit</tspan><tspan class="txt">: </tspan><tspan class="str">"nano-banana-2.1"</tspan><tspan class="txt">, </tspan><tspan class="prp">svg</tspan><tspan class="txt">: </tspan><tspan class="str">"recraft-v4.1"</tspan><tspan class="txt"> });</tspan></text>
+      <text x="64" y="228"><tspan class="kw">const</tspan> <tspan class="txt">art = </tspan><tspan class="kw">await</tspan> <tspan class="txt">nvx.</tspan><tspan class="fn">imagine</tspan><tspan class="txt">({ </tspan><tspan class="prp">raw</tspan><tspan class="txt">: </tspan><tspan class="str">"flux-3.1-image"</tspan><tspan class="txt">,</tspan></text>
+      <text x="80" y="247"><tspan class="prp">edit</tspan><tspan class="txt">: </tspan><tspan class="str">"nano-banana-3"</tspan><tspan class="txt">, </tspan><tspan class="prp">svg</tspan><tspan class="txt">: </tspan><tspan class="str">"recraft-v4.1"</tspan><tspan class="txt"> });</tspan></text>
     </g>
 
     <g class="stage-c">
-      <text x="64" y="266" class="cmt">// 3. 4K Cinema Video, Lip-Sync Avatars &amp; Persian Voice</text>
-      <text x="64" y="285"><tspan class="kw">await</tspan> <tspan class="txt">nvx.</tspan><tspan class="fn">direct</tspan><tspan class="txt">({ </tspan><tspan class="prp">cinema</tspan><tspan class="txt">: [</tspan><tspan class="str">"omni-1.2"</tspan><tspan class="txt">, </tspan><tspan class="str">"seedance-2.0"</tspan><tspan class="txt">],</tspan></text>
-      <text x="80" y="304"><tspan class="prp">voice</tspan><tspan class="txt">: </tspan><tspan class="str">"veo-3.1"</tspan><tspan class="txt">, </tspan><tspan class="prp">tts</tspan><tspan class="txt">: </tspan><tspan class="str">"navidix-persian-tts"</tspan><tspan class="txt"> });</tspan></text>
+      <text x="64" y="266" class="cmt">// 3. 4K Multi-Ref Cinema, Lip-Sync &amp; Persian Voice</text>
+      <text x="64" y="285"><tspan class="kw">await</tspan> <tspan class="txt">nvx.</tspan><tspan class="fn">direct</tspan><tspan class="txt">({ </tspan><tspan class="prp">cinema</tspan><tspan class="txt">: [</tspan><tspan class="str">"flux-3.1"</tspan><tspan class="txt">, </tspan><tspan class="str">"seedance-2.5"</tspan><tspan class="txt">],</tspan></text>
+      <text x="80" y="304"><tspan class="prp">long</tspan><tspan class="txt">: </tspan><tspan class="str">"happywan-prime"</tspan><tspan class="txt">, </tspan><tspan class="prp">tts</tspan><tspan class="txt">: </tspan><tspan class="str">"navidix-tts"</tspan><tspan class="txt"> });</tspan></text>
     </g>
     <rect x="468" y="292" width="6.5" height="14" rx="1.2" fill="#38BDF8" class="cur-ide"/>
   </g>
@@ -490,14 +490,14 @@ $termSvg = @"
   <g transform="translate(670, 140)">
     <rect x="0" y="0" width="172" height="52" rx="10" fill="#0E2329" stroke="#10B981" stroke-width="1.2"/>
     <text x="12" y="21" class="sans" font-size="12" font-weight="700" fill="#D1FAE5">Studio Image &amp; SVG</text>
-    <text x="12" y="38" class="mono" font-size="9.5" fill="#6EE7B7">Flux 3 &#183; Nano Banana 2.1</text>
+    <text x="12" y="38" class="mono" font-size="9.5" fill="#6EE7B7">Flux 3.1 &#183; Nano Banana 3</text>
   </g>
 
   <!-- Engine Node 3: Cinema Video -->
   <g transform="translate(670, 208)">
     <rect x="0" y="0" width="172" height="52" rx="10" fill="#231220" stroke="#E3202A" stroke-width="1.2"/>
     <text x="12" y="21" class="sans" font-size="12" font-weight="700" fill="#FFE4E6">Cinema &amp; Avatars</text>
-    <text x="12" y="38" class="mono" font-size="9.5" fill="#FDA4AF">Omni 1.2 &#183; Seedance &#183; Veo</text>
+    <text x="12" y="38" class="mono" font-size="9.5" fill="#FDA4AF">FLUX 3.1 &#183; Seedance 2.5</text>
   </g>
 
   <!-- Engine Node 4: Persian Audio -->
@@ -590,7 +590,7 @@ $archSvg = @"
     <text x="16" y="105" class="sans" font-size="12.2" fill="#9EB3D6">Film Room, Avatars, 4K Video,</text>
     <text x="16" y="123" class="sans" font-size="12.2" fill="#9EB3D6">Audio TTS, Code &amp; AI Agents.</text>
     <rect x="16" y="135" width="146" height="20" rx="6" fill="#0F1F3A" stroke="#25487F" stroke-width="1"/>
-    <text x="24" y="149" class="mono" font-size="9.6" fill="#93C5FD">66 SERVICES &#183; LIVE PWA</text>
+    <text x="24" y="149" class="mono" font-size="9.6" fill="#93C5FD">72 SERVICES &#183; LIVE MCP</text>
   </g>
 
   <!-- Card 3: Practical AI Curriculum -->
@@ -606,8 +606,8 @@ $archSvg = @"
     <text x="16" y="87" class="sans" font-size="12.2" fill="#9EB3D6">Field-tested prompt systems,</text>
     <text x="16" y="105" class="sans" font-size="12.2" fill="#9EB3D6">character consistency &amp; real</text>
     <text x="16" y="123" class="sans" font-size="12.2" fill="#9EB3D6">multi-model pipelines.</text>
-    <rect x="16" y="135" width="136" height="20" rx="6" fill="#0E2424" stroke="#1D5B4B" stroke-width="1"/>
-    <text x="24" y="149" class="mono" font-size="9.8" fill="#6EE7B7">56 INTERACTIVE PAGES</text>
+    <rect x="16" y="135" width="148" height="20" rx="6" fill="#0E2424" stroke="#1D5B4B" stroke-width="1"/>
+    <text x="24" y="149" class="mono" font-size="9.6" fill="#6EE7B7">578 STYLES &#183; 7 3D LABS</text>
   </g>
 
   <!-- Card 4: Spatial & Motion Web -->
@@ -760,7 +760,7 @@ $($gridCells.ToString())
     <animate attributeName="x" values="32;440;32" dur="6.8s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="36" y="184" class="mono" font-size="10.2" fill="#8EA7CE">FE: <tspan fill="#FFFFFF" font-weight="700">1,326</tspan>  &#183;  GW: <tspan fill="#FFFFFF" font-weight="700">553</tspan>  &#183;  <tspan fill="#FFFFFF" font-weight="700">1,879+</tspan> commits</text>
+  <text x="36" y="184" class="mono" font-size="10.2" fill="#8EA7CE">FE: <tspan fill="#FFFFFF" font-weight="700">1,534</tspan>  &#183;  GW: <tspan fill="#FFFFFF" font-weight="700">631</tspan>  &#183;  <tspan fill="#FFFFFF" font-weight="700">2,165+</tspan> commits</text>
   <g transform="translate(362, 174)">
     <text x="-8" y="10" text-anchor="end" class="mono" font-size="9.5" fill="#6F88B0">LOAD</text>
     <rect x="0" y="1" width="9" height="9" rx="2" fill="#131E34"/>
@@ -769,11 +769,11 @@ $($gridCells.ToString())
     <rect x="39" y="1" width="9" height="9" rx="2" fill="#E3202A"/>
     <rect x="52" y="1" width="9" height="9" rx="2" fill="#FF5E57"/>
   </g>
-  <text x="36" y="203" class="mono" font-size="10" fill="#647FA8">66 Backend Services &#183; Multi-Track NLE &#183; 60fps Motion &#183; Telegram Bot</text>
+  <text x="36" y="203" class="mono" font-size="10" fill="#647FA8">72 Backend Services &#183; Remote MCP &#183; Cut NLE &#183; 60fps Motion</text>
 
   <rect x="500" y="18" width="442" height="200" rx="13" fill="#0B1222" stroke="#243656" stroke-width="1.2"/>
   <text x="518" y="42" class="mono" font-size="11" font-weight="700" fill="#B9D5FF" letter-spacing="0.9">NAVIDIX 2026 FLAGSHIP AI INDEX</text>
-  <text x="924" y="42" text-anchor="end" class="mono" font-size="10.2" fill="#7DD3FC">VERIFIED &#183; NOV 2026</text>
+  <text x="924" y="42" text-anchor="end" class="mono" font-size="10.2" fill="#7DD3FC">VERIFIED &#183; DEC 2026</text>
   <line x1="500" y1="53" x2="942" y2="53" stroke="#1E2E4A" stroke-width="1"/>
 
 $($benchDraw.ToString())
